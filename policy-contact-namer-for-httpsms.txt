@@ -1,0 +1,20 @@
+Privacy Policy
+Data Collection and Storage
+
+This extension does not collect, store, or transmit any personal data.
+
+No user information, browsing data, contact data, or other personal information is saved on our servers or shared with third parties.
+
+Use of Permissions
+
+Any permissions requested by the extension (such as access to contacts or other Chrome APIs) are used solely to provide the core functionality of the extension.
+
+All processing happens locally in the user’s browser where possible, and no data is sent externally.
+
+Third-Party Services
+
+This extension does not use third-party analytics, tracking, or advertising services.
+
+Changes to This Policy
+
+If the data practices of this extension change in the future, this privacy policy will be updated accordingly in the Chrome Web Store listing before any changes take effect.
